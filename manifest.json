@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "categories": [
+    "이탈리안 브레인롯"
+  ],
+  "templates": [
+    {
+      "id": "001",
+      "title": "라 바카 사투르노 사투르니타",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/001.jpg",
+      "image": "images/001.png",
+      "isSketch": true
+    },
+    {
+      "id": "002",
+      "title": "라 바카 사투르노 vs 지라파 첼레스테",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/002.jpg",
+      "image": "images/002.png",
+      "isSketch": true
+    },
+    {
+      "id": "003",
+      "title": "지라파 첼레스테",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/003.jpg",
+      "image": "images/003.png",
+      "isSketch": true
+    },
+    {
+      "id": "004",
+      "title": "지라파 첼레스테 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/004.jpg",
+      "image": "images/004.png",
+      "isSketch": true
+    },
+    {
+      "id": "005",
+      "title": "리릴리 라릴라",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/005.jpg",
+      "image": "images/005.png",
+      "isSketch": true
+    },
+    {
+      "id": "006",
+      "title": "리릴리 라릴라 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/006.jpg",
+      "image": "images/006.png",
+      "isSketch": true
+    },
+    {
+      "id": "007",
+      "title": "발레리나 카푸치나 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/007.jpg",
+      "image": "images/007.png",
+      "isSketch": true
+    },
+    {
+      "id": "008",
+      "title": "발레리나 카푸치나 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/008.jpg",
+      "image": "images/008.png",
+      "isSketch": true
+    },
+    {
+      "id": "009",
+      "title": "발레리나 카푸치나 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/009.jpg",
+      "image": "images/009.png",
+      "isSketch": true
+    },
+    {
+      "id": "010",
+      "title": "보네카 암발라부",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/010.jpg",
+      "image": "images/010.png",
+      "isSketch": true
+    },
+    {
+      "id": "011",
+      "title": "보네카 암발라부 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/011.jpg",
+      "image": "images/011.png",
+      "isSketch": true
+    },
+    {
+      "id": "012",
+      "title": "보브리토 반디토",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/012.jpg",
+      "image": "images/012.png",
+      "isSketch": true
+    },
+    {
+      "id": "013",
+      "title": "보브리토 반디토 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/013.jpg",
+      "image": "images/013.png",
+      "isSketch": true
+    },
+    {
+      "id": "014",
+      "title": "부르발로니 롤릴롤리",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/014.jpg",
+      "image": "images/014.png",
+      "isSketch": true
+    },
+    {
+      "id": "015",
+      "title": "부르발로니 롤릴롤리 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/015.jpg",
+      "image": "images/015.png",
+      "isSketch": true
+    },
+    {
+      "id": "016",
+      "title": "부르발로니 롤릴롤리 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/016.jpg",
+      "image": "images/016.png",
+      "isSketch": true
+    },
+    {
+      "id": "017",
+      "title": "브르르 브르르 파타핌",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/017.jpg",
+      "image": "images/017.png",
+      "isSketch": true
+    },
+    {
+      "id": "018",
+      "title": "블루베리니 옥토푸시니 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/018.jpg",
+      "image": "images/018.png",
+      "isSketch": true
+    },
+    {
+      "id": "019",
+      "title": "블루베리니 옥토푸시니 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/019.jpg",
+      "image": "images/019.png",
+      "isSketch": true
+    },
+    {
+      "id": "020",
+      "title": "블루베리니 옥토푸시니 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/020.jpg",
+      "image": "images/020.png",
+      "isSketch": true
+    },
+    {
+      "id": "021",
+      "title": "침팬치니 바나니니 (웃는)",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/021.jpg",
+      "image": "images/021.png",
+      "isSketch": true
+    },
+    {
+      "id": "022",
+      "title": "침팬치니 바나니니 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/022.jpg",
+      "image": "images/022.png",
+      "isSketch": true
+    },
+    {
+      "id": "023",
+      "title": "침팬치니 바나니니 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/023.jpg",
+      "image": "images/023.png",
+      "isSketch": true
+    },
+    {
+      "id": "024",
+      "title": "카푸치노 아사시노",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/024.jpg",
+      "image": "images/024.png",
+      "isSketch": true
+    },
+    {
+      "id": "025",
+      "title": "타타타타 사후르",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/025.jpg",
+      "image": "images/025.png",
+      "isSketch": true
+    },
+    {
+      "id": "026",
+      "title": "트랄랄레로 트랄랄라",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/026.jpg",
+      "image": "images/026.jpg",
+      "isSketch": true
+    },
+    {
+      "id": "027",
+      "title": "트로파트리파",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/027.jpg",
+      "image": "images/027.png",
+      "isSketch": true
+    },
+    {
+      "id": "028",
+      "title": "트룰리메로 트룰리치나 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/028.jpg",
+      "image": "images/028.png",
+      "isSketch": true
+    },
+    {
+      "id": "029",
+      "title": "트룰리메로 트룰리치나 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/029.jpg",
+      "image": "images/029.png",
+      "isSketch": true
+    },
+    {
+      "id": "030",
+      "title": "트룰리메로 트룰리치나 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/030.jpg",
+      "image": "images/030.png",
+      "isSketch": true
+    },
+    {
+      "id": "031",
+      "title": "트리피트로피 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/031.jpg",
+      "image": "images/031.png",
+      "isSketch": true
+    },
+    {
+      "id": "032",
+      "title": "트리피트로피 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/032.jpg",
+      "image": "images/032.png",
+      "isSketch": true
+    },
+    {
+      "id": "033",
+      "title": "합성 모음 0",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/033.jpg",
+      "image": "images/033.png",
+      "isSketch": true
+    },
+    {
+      "id": "034",
+      "title": "합성 모음 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/034.jpg",
+      "image": "images/034.png",
+      "isSketch": true
+    },
+    {
+      "id": "035",
+      "title": "합성 모음 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/035.jpg",
+      "image": "images/035.png",
+      "isSketch": true
+    },
+    {
+      "id": "036",
+      "title": "합성 모음 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/036.jpg",
+      "image": "images/036.png",
+      "isSketch": true
+    },
+    {
+      "id": "037",
+      "title": "합성 모음 4",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/037.jpg",
+      "image": "images/037.png",
+      "isSketch": true
+    },
+    {
+      "id": "038",
+      "title": "이탈리안 브레인롯 4",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/038.jpg",
+      "image": "images/038.jpg",
+      "isSketch": true
+    },
+    {
+      "id": "039",
+      "title": "이탈리안 브레인롯 21",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/039.jpg",
+      "image": "images/039.jpg",
+      "isSketch": true
+    },
+    {
+      "id": "040",
+      "title": "단체 이미지 1",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/040.jpg",
+      "image": "images/040.png",
+      "isSketch": true
+    },
+    {
+      "id": "041",
+      "title": "단체 이미지 2",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/041.jpg",
+      "image": "images/041.png",
+      "isSketch": true
+    },
+    {
+      "id": "042",
+      "title": "단체 이미지 3",
+      "category": "이탈리안 브레인롯",
+      "thumbnail": "thumbs/042.jpg",
+      "image": "images/042.png",
+      "isSketch": true
+    }
+  ]
+}
