@@ -93,22 +93,6 @@
       "isSketch": true
     },
     {
-      "id": "012",
-      "title": "보브리토 반디토",
-      "category": "이탈리안 브레인롯",
-      "thumbnail": "thumbs/012.jpg",
-      "image": "images/012.png",
-      "isSketch": true
-    },
-    {
-      "id": "013",
-      "title": "보브리토 반디토 2",
-      "category": "이탈리안 브레인롯",
-      "thumbnail": "thumbs/013.jpg",
-      "image": "images/013.png",
-      "isSketch": true
-    },
-    {
       "id": "014",
       "title": "부르발로니 롤릴롤리",
       "category": "이탈리안 브레인롯",
@@ -274,14 +258,6 @@
       "category": "이탈리안 브레인롯",
       "thumbnail": "thumbs/034.jpg",
       "image": "images/034.png",
-      "isSketch": true
-    },
-    {
-      "id": "035",
-      "title": "합성 모음 2",
-      "category": "이탈리안 브레인롯",
-      "thumbnail": "thumbs/035.jpg",
-      "image": "images/035.png",
       "isSketch": true
     },
     {
